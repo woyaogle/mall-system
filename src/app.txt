@@ -1,1 +1,1 @@
-# 商城核心模块 
+# Mall core module: promo main branch 
