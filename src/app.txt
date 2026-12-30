@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 # ÓÅ»ÝÈ¯¼ÆËãÄ£¿é£ºÂú100¼õ20 
+=======
+# Mall core module: promo main branch 
+>>>>>>> origin/develop
