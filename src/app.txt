@@ -1,1 +1,1 @@
-# Mall core module: promo main branch 
+# Mall core module: promo main branch + coupon calculation
